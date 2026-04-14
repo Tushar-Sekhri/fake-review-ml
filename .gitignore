@@ -1,0 +1,25 @@
+# Data files (too large for GitHub)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.env/
+env/
+
+# macOS
+.DS_Store
+
+# Jupyter
+notebooks/.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
